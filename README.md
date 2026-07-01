@@ -204,4 +204,4 @@ The desired trajectory is a *mathematically perfect* 0.04 m circle by constructi
 
 ## Credits & License
 
-Project, model, and report by **Amine El Aruk** (Robotics Control Systems course, Necmettin Erbakan University). No license file is included yet — add one (e.g. MIT) before allowing reuse.
+Project, model, and report by **Amine El Aruk** (Robotics Control Systems)
